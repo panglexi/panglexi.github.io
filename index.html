@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Lexi Pang</title>
+    <meta name="author" content="Lexi Pang">
+    <meta name="description" content="Lexi Pang — undergraduate in the Tong Class at Peking University, working on generative models, physical world modeling, and human motion.">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <meta property="og:title" content="Lexi Pang">
+    <meta property="og:description" content="Undergraduate in the Tong Class at Peking University, working on generative models, physical world modeling, and human motion.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://panglexi.github.io/">
+    <meta property="og:image" content="https://panglexi.github.io/images/LexiPang.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <main class="page">
+      <header class="bio">
+        <div class="bio-text">
+          <h1 class="name">Lexi Pang</h1>
+          <p>
+            I'm an undergraduate student in Artificial Intelligence at <a href="https://www.pku.edu.cn/">Peking University</a>, where I'm part of the <a href="https://www.ai.pku.edu.cn/">Tong Class</a> (Honors Program in Artificial Intelligence).
+          </p>
+          <p>
+            I'm currently a research intern at the <a href="https://svl.stanford.edu/">Stanford Vision and Learning Lab</a>, advised by <a href="https://jiajunwu.com/">Prof. Jiajun Wu</a>, working on physics-inspired video prediction and 4D world models.
+            At Peking University, I work with <a href="https://yzhu.io/">Prof. Yixin Zhu</a> in the Cognitive Reasoning Lab on human motion generation and humanoid robot learning.
+            I previously worked with Prof. Yizhou Wang in the CVDA Lab on training-free controllable image generation, and with <a href="https://siyuanhuang.com/">Dr. Siyuan Huang</a> at the Beijing Institute for General Artificial Intelligence (BIGAI).
+          </p>
+          <p class="bio-links">
+            <a href="mailto:panglexi@cs.stanford.edu">Email</a> &nbsp;/&nbsp;
+            <a href="https://github.com/panglexi/">GitHub</a>
+          </p>
+        </div>
+        <div class="bio-photo">
+          <a href="images/LexiPang.jpg"><img src="images/LexiPang.jpg" alt="Lexi Pang" width="405" height="405"></a>
+        </div>
+      </header>
+
+      <section class="section-header">
+        <h2>Research</h2>
+        <p>
+          I'm interested in generative models, computer vision, and embodied AI. My research focuses on building generative models that understand and respect the physical world, from controllable image generation to human motion generation and physically grounded video prediction. Papers where I am a first or co-first author are <span class="highlight">highlighted</span>. * denotes equal contribution.
+        </p>
+      </section>
+
+      <section class="papers">
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <img src="images/motionmaster.jpg" alt="MotionMaster: Generalizable Text-Driven Motion Generation and Editing" width="160">
+        </div>
+        <div class="paper-info">
+          <a href="https://jnnan.github.io/motionmaster/" class="papertitle">MotionMaster: Generalizable Text-Driven Motion Generation and Editing</a>
+          <div class="paper-authors"><a href="https://jnnan.github.io/">Nan Jiang</a>*, Yunhao Li*, <strong>Lexi Pang</strong>*, <a href="https://mileret.github.io/">Zimo He</a>, <a href="https://siyuanhuang.com/">Siyuan Huang</a>, <a href="https://yzhu.io/">Yixin Zhu</a></div>
+          <div class="paper-venue"><em>CVPR</em>, 2026</div>
+          <div class="paper-links"><a href="https://jnnan.github.io/motionmaster/">project page</a> / <a href="https://openaccess.thecvf.com/content/CVPR2026/html/Jiang_MotionMaster_Generalizable_Text-Driven_Motion_Generation_and_Editing_CVPR_2026_paper.html">paper</a> / <a href="https://github.com/liyanhu666666/MotionMaster">code</a></div>
+          <p class="paper-desc">A unified end-to-end framework for generalizable text-driven motion generation and editing, built on a 10,000-hour motion dataset and a multimodal LLM fine-tuned with discrete motion tokens in a shared embedding space.</p>
+        </div>
+      </article>
+      <article class="paper highlighted">
+        <div class="paper-media">
+          <img src="images/richcontrol.jpg" alt="RichControl: Structure- and Appearance-Rich Training-Free Spatial Control for Text-to-Image Generation" width="160">
+        </div>
+        <div class="paper-info">
+          <a href="https://arxiv.org/abs/2507.02792" class="papertitle">RichControl: Structure- and Appearance-Rich Training-Free Spatial Control for Text-to-Image Generation</a>
+          <div class="paper-authors"><strong>Lexi Pang</strong>, Liheng Zhang, Hang Ye, Xiaoxuan Ma, Yizhou Wang</div>
+          <div class="paper-venue"><em>AI CoCreate Workshop @ ECCV</em>, 2026 &nbsp;<strong style="color:#c0392b;">(Best Student Paper Award)</strong></div>
+          <div class="paper-links"><a href="https://arxiv.org/abs/2507.02792">arXiv</a></div>
+          <p class="paper-desc">A training-free framework for precise spatial control in text-to-image generation that decouples the feature injection schedule from the denoising process, and plugs into existing state-of-the-art baselines across UNet and DiT backbones.</p>
+        </div>
+      </article>
+      <article class="paper">
+        <div class="paper-media">
+          <img src="images/uniact.jpg" alt="UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots" width="160">
+        </div>
+        <div class="paper-info">
+          <a href="https://jnnan.github.io/uniact/" class="papertitle">UniAct: Unified Motion Generation and Action Streaming for Humanoid Robots</a>
+          <div class="paper-authors"><a href="https://jnnan.github.io/">Nan Jiang</a>*, <a href="https://mileret.github.io/">Zimo He</a>*, Wanhe Yu, <strong>Lexi Pang</strong>, Yunhao Li, Hongjie Li, Jieming Cui, Yuhan Li, Yizhou Wang, <a href="https://yzhu.io/">Yixin Zhu</a>, <a href="https://siyuanhuang.com/">Siyuan Huang</a></div>
+          <div class="paper-venue"><em>arXiv</em>, 2025 &nbsp;(submitted to <em>RA-L</em>)</div>
+          <div class="paper-links"><a href="https://jnnan.github.io/uniact/">project page</a> / <a href="https://arxiv.org/abs/2512.24321">arXiv</a></div>
+          <p class="paper-desc">A unified framework that lets humanoid robots execute multimodal instructions (language, music, trajectories) by generating motion tokens through a shared representation and streaming them for real-time whole-body control.</p>
+        </div>
+      </article>
+      </section>
+
+      <section class="section-header">
+        <h2>Miscellanea</h2>
+      </section>
+
+      <section class="misc">
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #fcb97d;">
+            <h2>Honors</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+            <div>Best Student Paper Award, AI CoCreate Workshop @ ECCV 2026</div>
+            <div>Leo Koguan Scholarship (Top 1%), 2026</div>
+            <div>Dean's Scholarship, Institute for AI, Peking University (Top 2%), 2026</div>
+            <div>Merit Student, Peking University (Top 5%), 2026</div>
+            <div>Zhang Wenjin Scholarship (Top 5%), 2025</div>
+            <div>Soong Ching Ling "Future Scholarship" (Top 5%), 2025</div>
+            <div>Silver Medal, 36th Chinese Chemistry Olympiad (CChO)</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #edd892;">
+            <h2>Teaching</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+            <div>Teaching Assistant, Sino-US Youth Artificial Intelligence Exchange Program, Peking University, 2025</div>
+        </div>
+      </div>
+      <div class="misc-row">
+        <div class="misc-badge">
+          <div class="colored-box" style="background-color: #aaba9e;">
+            <h2>Service</h2>
+          </div>
+        </div>
+        <div class="misc-links">
+            <div>Sports Committee Member, Tong Class of 2023, Peking University</div>
+        </div>
+      </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>
+          Website template from <a href="https://github.com/jonbarron/jonbarron.github.io">Jon Barron</a>.
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>
