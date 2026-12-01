@@ -428,3 +428,58 @@ h2 {
     padding: 0 16px;
   }
 }
+
+/* ==========================================================================
+   Lexi Pang customizations: wide rectangular teasers, Selected Awards
+   ========================================================================== */
+.papers .paper {
+  grid-template-columns: 292px minmax(0, 1fr);
+}
+
+.teaser {
+  width: 260px;
+  overflow: hidden;
+  border: 1px solid #dddddd;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.teaser img,
+.teaser video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.paper-links a {
+  margin-right: 6px;
+}
+
+.awards {
+  padding: 0 16px 16px;
+}
+
+.awards p {
+  margin: 0 0 8px;
+}
+
+.bio-photo img {
+  border: 1px solid #dddddd;
+}
+
+@media (max-width: 640px) {
+  .papers .paper {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .papers .paper-media {
+    padding: 12px 12px 0;
+  }
+
+  .teaser {
+    width: 100%;
+    max-width: 360px;
+  }
+}
