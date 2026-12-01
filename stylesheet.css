@@ -279,7 +279,7 @@ h2 {
 }
 
 .paper-authors {
-  text-wrap: balance;
+  text-wrap: wrap;
 }
 
 .paper-authors a,
@@ -449,12 +449,6 @@ h2 {
   display: block;
   width: 100%;
   height: auto;
-  aspect-ratio: 4 / 3;
-  object-fit: cover;
-}
-
-.paper-links a {
-  margin-right: 6px;
 }
 
 .awards {
@@ -466,7 +460,11 @@ h2 {
 }
 
 .bio-photo img {
+  width: 80%;
+  max-width: 240px;
+  margin: 0 auto;
   border: 1px solid #dddddd;
+  border-radius: 4px;
 }
 
 @media (max-width: 640px) {
@@ -482,4 +480,12 @@ h2 {
     width: 100%;
     max-width: 360px;
   }
+
+  .bio-photo img {
+    width: 160px;
+  }
+}
+
+.paper-authors sup {
+  line-height: 0;
 }
